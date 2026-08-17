@@ -155,7 +155,7 @@ export const SystemHealth = (): React.JSX.Element => {
         <span className="text-xs" style={{ color: "var(--fb-dashboard-chart-label)" }}>Database</span>
         <span
           className="font-semibold capitalize"
-          style={{ color: databaseStatus === "connected" ? "#00D492" : "rgba(255,255,255,0.6)" }}
+          style={{ color: databaseStatus === "connected" ? "#00D492" : "var(--fb-dashboard-disconnected)" }}
         >
           {isLoading ? "—" : databaseStatus}
         </span>

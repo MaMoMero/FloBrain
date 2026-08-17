@@ -353,29 +353,6 @@ body {
   box-shadow: var(--fb-dashboard-card-shadow);
 }
 
-/* Keep legacy inline Dashboard colors inside the light palette. */
-.light .fb-dashboard-card [style*="rgba(124, 58, 237, 0.18)"] {
-  background: var(--fb-dashboard-inner-bg) !important;
-  border-color: var(--fb-dashboard-inner-border) !important;
-}
-
-.light .fb-dashboard-card [style*="rgba(255, 255, 255"],
-.light .fb-dashboard-card [style*="rgba(255,255,255"] {
-  color: var(--fb-dashboard-chart-label) !important;
-}
-
-.light .fb-dashboard-card [style*="#FFFFFF"] {
-  color: var(--fb-dashboard-stat) !important;
-}
-
-.light .fb-dashboard-card [style*="#FCA5A5"] {
-  color: var(--fb-dashboard-critical-text) !important;
-}
-
-.light .fb-dashboard-card [style*="#FCD34D"] {
-  color: var(--fb-dashboard-warning-text) !important;
-}
-
 .light .fb-page--dashboard {
   background: #d8b4fe;
 }
