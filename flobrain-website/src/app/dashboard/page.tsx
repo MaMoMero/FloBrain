@@ -19,8 +19,7 @@ export default function Dashboard() {
   return (
     <MotionProvider>
       <main
-        className="min-h-screen text-white px-4 pt-6 pb-24 sm:px-6 sm:pt-8 sm:pb-28 md:p-8"
-        style={{ background: "linear-gradient(116.21deg, #290036 -1.81%, #070014 100%)" }}
+        className="fb-page fb-page--dashboard min-h-screen px-4 pt-6 pb-24 sm:px-6 sm:pt-8 sm:pb-28 md:p-8"
       >
         <div className="max-w-7xl mx-auto w-full overflow-x-clip">
           {/* Mobile Header */}
@@ -149,10 +148,10 @@ export default function Dashboard() {
           {/* Desktop Header */}
           <div className="hidden md:block mb-8">
             <Reveal variant="slideUp">
-              <h1 className="text-4xl font-bold mb-2">SYSTEM DASHBOARD</h1>
+              <h1 className="text-4xl font-bold mb-2" style={{ color: "var(--fb-dashboard-heading)" }}>SYSTEM DASHBOARD</h1>
             </Reveal>
             <Reveal variant="fadeIn" delay={0.08}>
-              <p className="text-zinc-400 text-base">
+              <p className="text-base" style={{ color: "var(--fb-text-muted)" }}>
                 Monitor your system health, workflows, and AI model performance
               </p>
             </Reveal>
