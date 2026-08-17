@@ -53,10 +53,10 @@ export const MemoryActivity = (): React.JSX.Element => {
           padding: "clamp(16px, 4vw, 32px)",
         }}
       >
-        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "rgba(255, 255, 255, 0.5)" }}>
+        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "var(--fb-dashboard-heading)" }}>
           MEMORY ACTIVITY
         </h2>
-        <p style={{ fontSize: "13px", color: "#FCA5A5" }}>Failed to load memory activity. Sign in may be required.</p>
+        <p style={{ fontSize: "13px", color: "var(--fb-dashboard-critical-text)" }}>Failed to load memory activity. Sign in may be required.</p>
       </div>
     );
   }

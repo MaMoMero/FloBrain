@@ -48,10 +48,10 @@ export const WorkflowEngine = (): React.JSX.Element => {
           padding: "clamp(16px, 3.2vw, 28px)",
         }}
       >
-        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "rgba(255, 255, 255, 0.5)" }}>
+        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "var(--fb-dashboard-heading)" }}>
           WORKFLOW ENGINE
         </h2>
-        <p style={{ fontSize: "13px", color: "#FCA5A5" }}>Failed to load error logs. Sign in may be required.</p>
+        <p style={{ fontSize: "13px", color: "var(--fb-dashboard-critical-text)" }}>Failed to load error logs. Sign in may be required.</p>
       </div>
     );
   }
@@ -117,7 +117,7 @@ export const WorkflowEngine = (): React.JSX.Element => {
 
       {/* Error List Section */}
       {!isLoading && alerts.length === 0 ? (
-        <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.4)" }}>No recent errors or warnings.</p>
+        <p style={{ fontSize: "13px", color: "var(--fb-dashboard-chart-label)" }}>No recent errors or warnings.</p>
       ) : (
         <div className="space-y-3 sm:space-y-3 mb-4 sm:mb-6">
           {alerts.map((alert: WorkflowAlert) => (
