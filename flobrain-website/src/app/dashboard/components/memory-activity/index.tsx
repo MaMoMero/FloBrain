@@ -53,10 +53,10 @@ export const MemoryActivity = (): React.JSX.Element => {
           padding: "clamp(16px, 4vw, 32px)",
         }}
       >
-        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "var(--fb-dashboard-heading)" }}>
+        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "rgba(255, 255, 255, 0.5)" }}>
           MEMORY ACTIVITY
         </h2>
-        <p style={{ fontSize: "13px", color: "var(--fb-dashboard-critical-text)" }}>Failed to load memory activity. Sign in may be required.</p>
+        <p style={{ fontSize: "13px", color: "#FCA5A5" }}>Failed to load memory activity. Sign in may be required.</p>
       </div>
     );
   }
@@ -104,8 +104,8 @@ export const MemoryActivity = (): React.JSX.Element => {
           className="rounded-lg"
           style={{
             padding: "clamp(14px, 3vw, 20px)",
-            background: "var(--fb-dashboard-inner-bg)",
-            border: "1px solid var(--fb-dashboard-inner-border)",
+            background: "rgba(124, 58, 237, 0.18)",
+            border: "1px solid rgba(168, 85, 247, 0.3)",
           }}
         >
           <div
@@ -113,7 +113,7 @@ export const MemoryActivity = (): React.JSX.Element => {
             style={{
               fontSize: "10px",
               letterSpacing: "0.5px",
-              color: "var(--fb-dashboard-chart-label)",
+              color: "rgba(255, 255, 255, 0.4)",
             }}
           >
             TODAY
@@ -132,7 +132,7 @@ export const MemoryActivity = (): React.JSX.Element => {
             className="whitespace-nowrap"
             style={{
               fontSize: "10px",
-              color: "var(--fb-dashboard-chart-label)",
+              color: "rgba(255, 255, 255, 0.35)",
             }}
           >
             chunks created
@@ -144,8 +144,8 @@ export const MemoryActivity = (): React.JSX.Element => {
           className="rounded-lg"
           style={{
             padding: "clamp(14px, 3vw, 20px)",
-            background: "var(--fb-dashboard-inner-bg)",
-            border: "1px solid var(--fb-dashboard-inner-border)",
+            background: "rgba(124, 58, 237, 0.18)",
+            border: "1px solid rgba(168, 85, 247, 0.3)",
           }}
         >
           <div
@@ -153,7 +153,7 @@ export const MemoryActivity = (): React.JSX.Element => {
             style={{
               fontSize: "10px",
               letterSpacing: "0.5px",
-              color: "var(--fb-dashboard-chart-label)",
+              color: "rgba(255, 255, 255, 0.4)",
             }}
           >
             THIS WEEK
@@ -172,7 +172,7 @@ export const MemoryActivity = (): React.JSX.Element => {
             className="whitespace-nowrap"
             style={{
               fontSize: "10px",
-              color: "var(--fb-dashboard-chart-label)",
+              color: "rgba(255, 255, 255, 0.35)",
             }}
           >
             {weekPercentage} trend
@@ -184,8 +184,8 @@ export const MemoryActivity = (): React.JSX.Element => {
           className="rounded-lg"
           style={{
             padding: "clamp(14px, 3vw, 20px)",
-            background: "var(--fb-dashboard-inner-bg)",
-            border: "1px solid var(--fb-dashboard-inner-border)",
+            background: "rgba(124, 58, 237, 0.18)",
+            border: "1px solid rgba(168, 85, 247, 0.3)",
           }}
         >
           <div
@@ -193,7 +193,7 @@ export const MemoryActivity = (): React.JSX.Element => {
             style={{
               fontSize: "10px",
               letterSpacing: "0.5px",
-              color: "var(--fb-dashboard-chart-label)",
+              color: "rgba(255, 255, 255, 0.4)",
             }}
           >
             TOTAL
@@ -212,7 +212,7 @@ export const MemoryActivity = (): React.JSX.Element => {
             className="whitespace-nowrap"
             style={{
               fontSize: "10px",
-              color: "var(--fb-dashboard-chart-label)",
+              color: "rgba(255, 255, 255, 0.35)",
             }}
           >
             all time
@@ -238,7 +238,7 @@ export const MemoryActivity = (): React.JSX.Element => {
             <span
               style={{
                 fontSize: "10px",
-                color: "var(--fb-dashboard-chart-label)",
+                color: "rgba(255, 255, 255, 0.35)",
               }}
             >
               Less
@@ -280,7 +280,7 @@ export const MemoryActivity = (): React.JSX.Element => {
             <span
               style={{
                 fontSize: "10px",
-                color: "var(--fb-dashboard-chart-label)",
+                color: "rgba(255, 255, 255, 0.35)",
               }}
             >
               More
@@ -299,7 +299,7 @@ export const MemoryActivity = (): React.JSX.Element => {
                 style={{
                   height: "15px",
                   fontSize: "10px",
-              color: "var(--fb-dashboard-chart-label)",
+                  color: "rgba(255, 255, 255, 0.4)",
                 }}
               >
                 {day}
@@ -343,7 +343,7 @@ export const MemoryActivity = (): React.JSX.Element => {
                     position: "absolute",
                     left: `${col * 27}px`,
                     fontSize: "10px",
-                    color: "var(--fb-dashboard-chart-label)",
+                    color: "rgba(255, 255, 255, 0.35)",
                     whiteSpace: "nowrap",
                   }}
                 >
@@ -365,7 +365,7 @@ export const MemoryActivity = (): React.JSX.Element => {
                   style={{
                     width: "24px",
                     fontSize: "8px",
-              color: "var(--fb-dashboard-chart-label)",
+                    color: "rgba(255, 255, 255, 0.4)",
                     lineHeight: "1",
                   }}
                 >
@@ -397,7 +397,7 @@ export const MemoryActivity = (): React.JSX.Element => {
                 key={label}
                 style={{
                   fontSize: "8px",
-                  color: "var(--fb-dashboard-chart-label)",
+                  color: "rgba(255, 255, 255, 0.35)",
                   whiteSpace: "nowrap",
                 }}
               >

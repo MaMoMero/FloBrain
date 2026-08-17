@@ -48,10 +48,10 @@ export const WorkflowEngine = (): React.JSX.Element => {
           padding: "clamp(16px, 3.2vw, 28px)",
         }}
       >
-        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "var(--fb-dashboard-heading)" }}>
+        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "rgba(255, 255, 255, 0.5)" }}>
           WORKFLOW ENGINE
         </h2>
-        <p style={{ fontSize: "13px", color: "var(--fb-dashboard-critical-text)" }}>Failed to load error logs. Sign in may be required.</p>
+        <p style={{ fontSize: "13px", color: "#FCA5A5" }}>Failed to load error logs. Sign in may be required.</p>
       </div>
     );
   }
@@ -117,7 +117,7 @@ export const WorkflowEngine = (): React.JSX.Element => {
 
       {/* Error List Section */}
       {!isLoading && alerts.length === 0 ? (
-        <p style={{ fontSize: "13px", color: "var(--fb-dashboard-chart-label)" }}>No recent errors or warnings.</p>
+        <p style={{ fontSize: "13px", color: "rgba(255,255,255,0.4)" }}>No recent errors or warnings.</p>
       ) : (
         <div className="space-y-3 sm:space-y-3 mb-4 sm:mb-6">
           {alerts.map((alert: WorkflowAlert) => (
@@ -145,20 +145,20 @@ export const WorkflowEngine = (): React.JSX.Element => {
                         className="rounded-full flex items-center justify-center"
                         style={{ width: "24px", height: "24px", background: "rgba(220, 38, 38, 0.2)" }}
                       >
-                        <AlertCircle className="w-4 h-4" style={{ color: "var(--fb-dashboard-critical-text)" }} />
+                        <AlertCircle className="w-4 h-4" style={{ color: "#FCA5A5" }} />
                       </div>
                     ) : (
                       <div
                         className="rounded-full flex items-center justify-center"
                         style={{ width: "24px", height: "24px", background: "rgba(245, 158, 11, 0.2)" }}
                       >
-                        <AlertTriangle className="w-4 h-4" style={{ color: "var(--fb-dashboard-warning-text)" }} />
+                        <AlertTriangle className="w-4 h-4" style={{ color: "#FCD34D" }} />
                       </div>
                     )}
                   </div>
                   <div className="flex items-center gap-1.5">
-                    <Clock className="w-3 h-3" style={{ color: "var(--fb-dashboard-icon-muted)" }} />
-                    <span style={{ fontSize: "11px", color: "var(--fb-dashboard-chart-label)" }}>
+                    <Clock className="w-3 h-3" style={{ color: "rgba(255, 255, 255, 0.3)" }} />
+                    <span style={{ fontSize: "11px", color: "rgba(255, 255, 255, 0.4)" }}>
                       {alert.timestamp}
                     </span>
                   </div>
@@ -171,14 +171,14 @@ export const WorkflowEngine = (): React.JSX.Element => {
                       className="rounded-full flex items-center justify-center"
                       style={{ width: "24px", height: "24px", background: "rgba(220, 38, 38, 0.2)" }}
                     >
-                      <AlertCircle className="w-4 h-4" style={{ color: "var(--fb-dashboard-critical-text)" }} />
+                      <AlertCircle className="w-4 h-4" style={{ color: "#FCA5A5" }} />
                     </div>
                   ) : (
                     <div
                       className="rounded-full flex items-center justify-center"
                       style={{ width: "24px", height: "24px", background: "rgba(245, 158, 11, 0.2)" }}
                     >
-                      <AlertTriangle className="w-4 h-4" style={{ color: "var(--fb-dashboard-warning-text)" }} />
+                      <AlertTriangle className="w-4 h-4" style={{ color: "#FCD34D" }} />
                     </div>
                   )}
                 </div>
@@ -204,7 +204,7 @@ export const WorkflowEngine = (): React.JSX.Element => {
                         style={{
                           padding: "3px 6px",
                           fontSize: "10px",
-                          color: "var(--fb-dashboard-chart-label)",
+                          color: "rgba(255, 255, 255, 0.4)",
                           wordBreak: "break-all",
                         }}
                       >
@@ -216,8 +216,8 @@ export const WorkflowEngine = (): React.JSX.Element => {
 
                 {/* Desktop Timestamp */}
                 <div className="hidden sm:flex items-center gap-1.5 flex-shrink-0">
-                  <Clock className="w-3.5 h-3.5" style={{ color: "var(--fb-dashboard-icon-muted)" }} />
-                  <span style={{ fontSize: "11px", color: "var(--fb-dashboard-chart-label)" }}>
+                  <Clock className="w-3.5 h-3.5" style={{ color: "rgba(255, 255, 255, 0.3)" }} />
+                  <span style={{ fontSize: "11px", color: "rgba(255, 255, 255, 0.4)" }}>
                     {alert.timestamp}
                   </span>
                 </div>

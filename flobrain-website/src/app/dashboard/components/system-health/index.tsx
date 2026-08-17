@@ -52,10 +52,10 @@ export const SystemHealth = (): React.JSX.Element => {
           padding: "clamp(20px, 4vw, 32px)",
         }}
       >
-        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "var(--fb-dashboard-heading)" }}>
+        <h2 className="font-semibold mb-1" style={{ fontSize: "11px", letterSpacing: "0.5px", color: "rgba(255, 255, 255, 0.5)" }}>
           SYSTEM HEALTH
         </h2>
-        <p style={{ fontSize: "13px", color: "var(--fb-dashboard-critical-text)" }}>{errorMessage}</p>
+        <p style={{ fontSize: "13px", color: "#FCA5A5" }}>{errorMessage}</p>
       </div>
     );
   }
@@ -155,7 +155,7 @@ export const SystemHealth = (): React.JSX.Element => {
         <span className="text-xs" style={{ color: "var(--fb-dashboard-chart-label)" }}>Database</span>
         <span
           className="font-semibold capitalize"
-          style={{ color: databaseStatus === "connected" ? "#00D492" : "var(--fb-dashboard-disconnected)" }}
+          style={{ color: databaseStatus === "connected" ? "#00D492" : "rgba(255,255,255,0.6)" }}
         >
           {isLoading ? "—" : databaseStatus}
         </span>
