@@ -26,7 +26,7 @@ export const SystemHealth = (): React.JSX.Element => {
     : systemStatus === "critical_error" ? "Critical Error"
     : "Offline";
   const dotColor =
-    systemStatus === "online" ? "#00D492"
+    systemStatus === "online" ? "var(--fb-dashboard-success)"
     : systemStatus === "idle" || systemStatus === "loading" ? "#F59E0B"
     : "#EF4444";
   const dotShadow =
@@ -94,7 +94,7 @@ export const SystemHealth = (): React.JSX.Element => {
             background: "rgba(0, 212, 146, 0.14)",
           }}
         >
-          <Activity className="w-4 h-4 sm:w-5 sm:h-5" style={{ color: "#00D492" }} />
+          <Activity className="w-4 h-4 sm:w-5 sm:h-5" style={{ color: "var(--fb-dashboard-success)" }} />
         </div>
       </div>
 
@@ -155,7 +155,7 @@ export const SystemHealth = (): React.JSX.Element => {
         <span className="text-xs" style={{ color: "var(--fb-dashboard-chart-label)" }}>Database</span>
         <span
           className="font-semibold capitalize"
-          style={{ color: databaseStatus === "connected" ? "#00D492" : "rgba(255,255,255,0.6)" }}
+          style={{ color: databaseStatus === "connected" ? "var(--fb-dashboard-success)" : "rgba(255,255,255,0.6)" }}
         >
           {isLoading ? "—" : databaseStatus}
         </span>

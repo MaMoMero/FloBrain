@@ -71,6 +71,7 @@
   --fb-dashboard-heatmap-2: #fde68a;
   --fb-dashboard-heatmap-3: #fbbf24;
   --fb-dashboard-heatmap-4: #f59e0b;
+  --fb-dashboard-success: #045900;
 
   --fb-pricing-card-bg: #ffffff;
   --fb-pricing-card-border: rgba(196, 181, 225, 0.65);
@@ -225,6 +226,7 @@
   --fb-dashboard-heatmap-2: #8b7000;
   --fb-dashboard-heatmap-3: #e8d000;
   --fb-dashboard-heatmap-4: #ffea00;
+  --fb-dashboard-success: #00D492;
 
   --fb-pricing-card-bg: rgba(26, 21, 37, 0.9);
   --fb-pricing-card-border: rgba(255, 255, 255, 0.1);

@@ -11,6 +11,7 @@ import { TokenUsage } from "./components/token-usage";
 import { MemoryActivity } from "./components/memory-activity";
 import { WorkflowEngine } from "./components/workflow-engine";
 import { MotionProvider, Reveal, Stagger, StaggerItem } from "@/components/motion";
+import { ThemeToggle } from "@/components/layout/ThemeToggle";
 
 export default function Dashboard() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -32,18 +33,21 @@ export default function Dashboard() {
                   <p className="text-xs text-zinc-400">v1 • AI Operating System</p>
                 </div>
               </div>
-              <button
-                type="button"
-                onClick={() => setIsMenuOpen((prev) => !prev)}
-                aria-label="Open dashboard menu"
-                className="h-10 w-10 rounded-full border border-white/10 bg-white/5 flex items-center justify-center"
-              >
-                {isMenuOpen ? (
-                  <X className="h-5 w-5 text-zinc-200" />
-                ) : (
-                  <Menu className="h-5 w-5 text-zinc-200" />
-                )}
-              </button>
+              <div className="flex items-center gap-3">
+                <ThemeToggle />
+                <button
+                  type="button"
+                  onClick={() => setIsMenuOpen((prev) => !prev)}
+                  aria-label="Open dashboard menu"
+                  className="h-10 w-10 rounded-full border border-white/10 bg-white/5 flex items-center justify-center"
+                >
+                  {isMenuOpen ? (
+                    <X className="h-5 w-5 text-zinc-200" />
+                  ) : (
+                    <Menu className="h-5 w-5 text-zinc-200" />
+                  )}
+                </button>
+              </div>
             </div>
 
             {isMenuOpen && (

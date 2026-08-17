@@ -107,7 +107,7 @@ export const TokenUsage = (): React.JSX.Element => {
             className="flex items-center gap-1.5 rounded-full font-semibold bg-transparent px-0 py-0 md:bg-[rgba(0,212,146,0.15)] md:px-[10px] md:py-[5px]"
             style={{
               fontSize: "clamp(11px, 2vw, 13px)",
-              color: "#00D492",
+              color: "var(--fb-dashboard-success)",
             }}
           >
             <TrendingUp className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
